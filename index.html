@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>부부가 산에 올라가면 :: 쁏</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@400;700&family=Noto+Sans+KR:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/main.css">
+    <script src="js/script.js"></script>
+</head>
+<body class="min-h-screen flex flex-col items-center selection:bg-emerald-200 selection:text-emerald-900">
+
+    <!-- 상단 내비게이션 -->
+    <nav class="w-full max-w-3xl mt-8 mb-4 px-6">
+        <ul class="flex justify-center space-x-8 md:space-x-12 border-b border-stone-200 pb-4">
+            <li>
+                <button onclick="switchTab('home')" id="btn-home" class="nav-btn text-lg font-medium text-stone-400 hover:text-emerald-700 transition-colors duration-200 active-nav">HOME</button>
+            </li>
+            <li>
+                <button onclick="switchTab('project')" id="btn-project" class="nav-btn text-lg font-medium text-stone-400 hover:text-emerald-700 transition-colors duration-200">PROJECTS</button>
+            </li>
+            <li>
+                <button onclick="switchTab('memo')" id="btn-memo" class="nav-btn text-lg font-medium text-stone-400 hover:text-emerald-700 transition-colors duration-200">MEMO</button>
+            </li>
+            <li>
+                <button onclick="switchTab('contact')" id="btn-contact" class="nav-btn text-lg font-medium text-stone-400 hover:text-emerald-700 transition-colors duration-200">CONTACT</button>
+            </li>
+        </ul>
+    </nav>
+
+    <!-- 메인 콘텐츠 영역 -->
+    <main class="w-full max-w-3xl px-6 py-8 flex-grow">
+
+        <!-- 1. HOME 섹션 -->
+        <section id="home" class="tab-content active flex-col items-center justify-center min-h-[50vh] text-center animate-fade-in">
+            <h2 class="text-ml text-emerald-400 tracking-tight mb-2">부부가 산에 올라가면</h2>
+            <!-- 프로필 이미지 -->
+            <div class="relative group">
+                <div class="w-48 h-48 md:w-56 md:h-56 rounded-full overflow-hidden border-4 border-green-200 shadow-sm mx-auto mt-1 mb-4 transition-transform duration-300 group-hover:scale-105">
+                    <img src="images/profile.png" alt="Profile Image" class="w-full h-full object-cover">
+                </div>
+            </div>
+            <h1 class="text-3xl font-bold text-emerald-800 serif-font tracking-tight mb-4">쁏</h1>
+            <!-- 자기소개 텍스트 -->
+            <div class="max-w-lg mx-auto space-y-4">
+                <p class="text-stone-600 serif-font leading-loose break-keep">
+                    게임, 코딩, T/ORPG와 창작을 좋아합니다.<br>
+                    좋아하는 것을 공유하고자 여러 가지를 만들고 있습니다.
+                </p>
+                <div class="pt-6">
+                    <a href="https://twitter.com/bb_uu_t" target="_blank"><span class="inline-block px-3 py-1 bg-emerald-50 text-emerald-600 text-xs rounded-full tracking-wider">@bb_uu_t</span></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. PROJECT 섹션 -->
+        <section id="project" class="tab-content flex-col space-y-6">
+            <div class="text-center mb-8">
+                <h2 class="text-2xl font-bold text-emerald-800 serif-font">Projects</h2>
+                <p class="text-sm text-stone-500 mt-2">작업한 프로젝트</p>
+            </div>
+
+            <!-- 프로젝트 아이템 1 -->
+            <article class="group flex flex-col md:flex-row bg-white rounded-xl overflow-hidden hover:shadow-md transition-shadow duration-300 border border-emerald-50">
+                <div class="w-full md:w-48 h-48 md:h-auto overflow-hidden shrink-0">
+                    <img src="images/pj_1.png" 
+                         alt="Project 1" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                </div>
+                <div class="p-6 flex flex-col justify-center">
+                    <h3 class="text-lg font-bold text-emerald-800 mb-2">
+                        <a href="https://sotsotssi.github.io/CoLivingSimulator/" target="_blank" class="hover:text-emerald-600 hover:underline decoration-emerald-300 underline-offset-4 transition-all">
+                            아파트 시뮬레이터 ↗
+                        </a>
+                    </h3>
+                    <p class="text-sm text-stone-500 mb-3">2025.12.13.</p>
+                    <p class="text-stone-600 text-sm leading-relaxed">
+                        친구모아 시리즈에서 영감을 받아 제작한 웹 기반 시뮬레이션 게임입니다.
+                        HTML5와 JavaScript로 구현했으며, 랜덤 이벤트와 MBTI를 기반으로 한 상호작용이 특징입니다.
+                    </p>
+                </div>
+            </article>
+
+            <!-- 프로젝트 아이템 2 -->
+            <article class="group flex flex-col md:flex-row bg-white rounded-xl overflow-hidden hover:shadow-md transition-shadow duration-300 border border-emerald-50">
+                <div class="w-full md:w-48 h-48 md:h-auto overflow-hidden shrink-0">
+                    <img src="images/pj_2.png" 
+                         alt="Project 2" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                </div>
+                <div class="p-6 flex flex-col justify-center">
+                    <h3 class="text-lg font-bold text-emerald-800 mb-2">
+                        <a href="https://sotsotssi.github.io/VocaStack/" target="_blank" class="hover:text-emerald-600 hover:underline decoration-emerald-300 underline-offset-4 transition-all">
+                            VOCA STACK ↗
+                        </a>
+                    </h3>
+                    <p class="text-sm text-stone-500 mb-3">2025.12.29.</p>
+                    <p class="text-stone-600 text-sm leading-relaxed">
+                        타자 연습과 같은 방식으로 단어 암기를 돕는 웹 애플리케이션입니다.
+                        HTML5와 JavaScript로 구현했으며, 
+                        <a href="https://sotsotssi.github.io/VocaStackM/" target="_blank" class="hover:text-emerald-600 hover:underline decoration-emerald-300 underline-offset-4 transition-all">모바일↗</a>
+                        버전도 별도로 제공합니다.
+                    </p>
+                </div>
+            </article>
+
+            <!-- 프로젝트 아이템 3 -->
+            <article class="group flex flex-col md:flex-row bg-white rounded-xl overflow-hidden hover:shadow-md transition-shadow duration-300 border border-emerald-50">
+                <div class="w-full md:w-48 h-48 md:h-auto overflow-hidden shrink-0">
+                    <img src="images/pj_3.png" 
+                         alt="Project 3" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                </div>
+                <div class="p-6 flex flex-col justify-center">
+                    <h3 class="text-lg font-bold text-emerald-800 mb-2">
+                        <a href="https://www.postype.com/@bbyutt/series/207669" class="hover:text-emerald-600 hover:underline decoration-emerald-300 underline-offset-4 transition-all">
+                            ORPG 도구들 ↗
+                        </a>
+                    </h3>
+                    <p class="text-sm text-stone-500 mb-3">2025.03.12. - 2026.01.05.</p>
+                    <p class="text-stone-600 text-sm leading-relaxed">
+                        ORPG를 위한 다양한 도구들을 Postype에 업로드 중입니다.
+                        EPUB 생성기, 채팅 자동 입력기, 코코포리아용 색상 팔레트 및 스탠딩 선택 버튼 확장 프로그램 등이 있습니다.
+                    </p>
+                </div>
+            </article>
+        </section>
+
+        <!-- 3. MEMO 섹션 -->
+        <section id="memo" class="tab-content flex-col w-full">
+            <div class="text-center mb-10">
+                <h2 class="text-2xl font-bold text-emerald-800 serif-font">Memo</h2>
+                <p class="text-sm text-stone-500 mt-2">기록장</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div class="bg-white p-6 rounded-lg border border-emerald-100 hover:border-emerald-300 transition-colors relative overflow-hidden">
+                    <div class="absolute top-0 left-0 w-1 h-full bg-emerald-200"></div>
+                    <span class="text-xs font-bold text-emerald-600 block mb-2">2026.01.07.</span>
+                    <p class="text-stone-600 text-sm leading-relaxed">
+                        소개 페이지 작성 완료.
+                    </p>
+                </div>
+                <div class="bg-white p-6 rounded-lg border border-emerald-100 hover:border-emerald-300 transition-colors relative overflow-hidden">
+                    <div class="absolute top-0 left-0 w-1 h-full bg-emerald-200"></div>
+                    <span class="text-xs font-bold text-emerald-600 block mb-2">2026.00.00.</span>
+                    <p class="text-stone-600 text-sm leading-relaxed">
+                        -
+                    </p>
+                </div>
+                <div class="bg-white p-6 rounded-lg border border-emerald-100 hover:border-emerald-300 transition-colors relative overflow-hidden">
+                    <div class="absolute top-0 left-0 w-1 h-full bg-emerald-200"></div>
+                    <span class="text-xs font-bold text-emerald-600 block mb-2">2026.00.00.</span>
+                    <p class="text-stone-600 text-sm leading-relaxed">
+                        -
+                    </p>
+                </div>
+                <div class="bg-white p-6 rounded-lg border border-emerald-100 hover:border-emerald-300 transition-colors relative overflow-hidden">
+                    <div class="absolute top-0 left-0 w-1 h-full bg-emerald-200"></div>
+                    <span class="text-xs font-bold text-emerald-600 block mb-2">2026.00.00.</span>
+                    <p class="text-stone-600 text-sm leading-relaxed">
+                        -
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. CONTACT 섹션 -->
+        <section id="contact" class="tab-content flex-col items-center justify-center min-h-[40vh] text-center">
+            <h2 class="text-2xl font-bold text-emerald-800 serif-font mb-8">Contact Me</h2>
+            
+            <div class="grid grid-cols-1 gap-6 w-full max-w-sm">
+                <!-- Email -->
+                <a href="mailto:sotsotssi@gmail.com" class="group flex items-center p-4 bg-white rounded-xl border border-stone-200 hover:border-emerald-300 hover:bg-emerald-50 transition-all duration-300">
+                    <div class="w-10 h-10 rounded-full bg-emerald-100 flex items-center justify-center text-emerald-700 group-hover:bg-emerald-200">
+                        <i class="ph ph-envelope-simple text-xl"></i>
+                    </div>
+                    <span class="ml-4 text-stone-600 group-hover:text-emerald-900 font-medium">sotsotssi@gmail.com</span>
+                </a>
+
+                <!-- Twitter / X -->
+                <a href="https://twitter.com/bb_uu_t" target="_blank" class="group flex items-center p-4 bg-white rounded-xl border border-stone-200 hover:border-emerald-300 hover:bg-emerald-50 transition-all duration-300">
+                    <div class="w-10 h-10 rounded-full bg-emerald-100 flex items-center justify-center text-emerald-700 group-hover:bg-emerald-200">
+                        <i class="ph ph-twitter-logo text-xl"></i>
+                    </div>
+                    <span class="ml-4 text-stone-600 group-hover:text-emerald-900 font-medium">@bb_uu_t</span>
+                </a>
+
+                <!-- Postype -->
+                <a href="https://www.postype.com/@bbyutt" target="_blank" class="group flex items-center p-4 bg-white rounded-xl border border-stone-200 hover:border-emerald-300 hover:bg-emerald-50 transition-all duration-300">
+                    <div class="w-10 h-10 rounded-full bg-emerald-100 flex items-center justify-center text-emerald-700 group-hover:bg-emerald-200">
+                        <p class="text-xl">P</p>
+                    </div>
+                    <span class="ml-4 text-stone-600 group-hover:text-emerald-900 font-medium">postype.com/@bbyutt</span>
+                </a>
+
+                <!-- GitHub -->
+                <a href="https://github.com/sotsotssi" target="_blank" class="group flex items-center p-4 bg-white rounded-xl border border-stone-200 hover:border-emerald-300 hover:bg-emerald-50 transition-all duration-300">
+                    <div class="w-10 h-10 rounded-full bg-emerald-100 flex items-center justify-center text-emerald-700 group-hover:bg-emerald-200">
+                        <i class="ph ph-github-logo text-xl"></i>
+                    </div>
+                    <span class="ml-4 text-stone-600 group-hover:text-emerald-900 font-medium">@sotsotssi</span>
+                </a>
+            </div>
+            
+            <div class="mt-12 text-stone-400 text-xs">
+                &copy; 2026 sotsotssi. All rights reserved.
+            </div>
+        </section>
+
+    </main>
+</body>
+</html>
